@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261225-092338-1D69-SunFifthPairCoverage",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "b1c6be9ef15aad2841bd50db8a29228edceffe2d8e61ea2ed14b9ee7417a44e4",
+      "source": {
+        "revision": "d285983f73b2d604a6fe5c339cf543f7f33e49c6",
+        "path": "README.md",
+        "sha256": "fe49c8a5b2fd7cac3ffce2d43ea52c596872d7378c4c20015e895390e66c97a2",
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "Zhi-Wei Sun, OEIS A349945, revision thirty-five, lines five and six, Conjecture one on existence.",
+        "prior_credit": "Zhi-Wei Sun gave the table and the first conjecture. JeremyDevs formalized the counting rule. ordinarybob established scaling, and Cameron-Lyons and k-karthik-pai gave bounds in finite ranges. Smaran Reddy Damugatla reports a computational check of existence. For the odd case, accorneroluca separated existence from a second representation, crediting Deldor14. Genovia35 and walterreade divided the existence question into ranges. The two finite intervals have versions by survexman and evstki, and by KoaOkano and walterreade, respectively."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each nonnegative integer $n$, let $r(n)$ count the ordered quadruples $(a,b,c,d)$ of nonnegative integers satisfying\n$$n=a^4+b^2+\\frac{c^4+d^2}{5}.$$\n\nIs $r(n)>0$ for every nonnegative integer $n$?",
+          "title": "Universal sums of two fourth powers and two squares with denominator five",
+          "value": "This asks for a representation at every input, including arbitrarily large integers."
+        },
+        "zh": {
+          "statement": "对每个非负整数 $n$，令 $r(n)$ 为满足下式的非负整数有序四元组 $(a,b,c,d)$ 的个数。\n$$n=a^4+b^2+\\frac{c^4+d^2}{5}.$$\n\n是否每个非负整数 $n$ 都满足 $r(n)>0$？",
+          "title": "分母为五的两个四次幂与两个平方能否表示所有非负整数",
+          "value": "这个问题要求每个非负整数都有表示，包括任意大的整数。"
+        }
+      }
+    }
+  }
 }
