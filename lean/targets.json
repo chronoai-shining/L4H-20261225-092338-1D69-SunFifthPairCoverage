@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "b1c6be9ef15aad2841bd50db8a29228edceffe2d8e61ea2ed14b9ee7417a44e4",
-      "source": {
-        "revision": "d285983f73b2d604a6fe5c339cf543f7f33e49c6",
-        "path": "README.md",
-        "sha256": "fe49c8a5b2fd7cac3ffce2d43ea52c596872d7378c4c20015e895390e66c97a2",
-        "authors": [
-          "Zhi-Wei Sun"
-        ],
-        "locator": "Zhi-Wei Sun, OEIS A349945, revision thirty-five, lines five and six, Conjecture one on existence.",
-        "prior_credit": "Zhi-Wei Sun gave the table and the first conjecture. JeremyDevs formalized the counting rule. ordinarybob established scaling, and Cameron-Lyons and k-karthik-pai gave bounds in finite ranges. Smaran Reddy Damugatla reports a computational check of existence. For the odd case, accorneroluca separated existence from a second representation, crediting Deldor14. Genovia35 and walterreade divided the existence question into ranges. The two finite intervals have versions by survexman and evstki, and by KoaOkano and walterreade, respectively."
-      },
       "reading": {
         "en": {
           "statement": "For each nonnegative integer $n$, let $r(n)$ count the ordered quadruples $(a,b,c,d)$ of nonnegative integers satisfying\n$$n=a^4+b^2+\\frac{c^4+d^2}{5}.$$\n\nIs $r(n)>0$ for every nonnegative integer $n$?",
@@ -35,7 +23,43 @@
           "title": "分母为五的两个四次幂与两个平方能否表示所有非负整数",
           "value": "这个问题要求每个非负整数都有表示，包括任意大的整数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The domain includes zero and has no upper bound.",
+        "correspondence": {
+          "conclusion": "At least one quadruple gives that integer.",
+          "correspondence": "Multiplication by the specified positive denominator enforces exact division. Each coordinate is bounded at a fixed input by its own nonnegative summand. Existence is equivalent to positivity of the finite count.",
+          "definitions": "The index and all four coordinates are nonnegative integers. Tuples are ordered and repetitions are allowed.",
+          "hypotheses": "Every nonnegative integer.",
+          "reviewer": "site-review-nlM73obKNJhMkZXeEMtJPC6KphKT-d7SvbrcjNwUG9w",
+          "scope": "The domain includes zero and has no upper bound.",
+          "source_statement": "For each nonnegative integer $n$, let $r(n)$ count the ordered quadruples $(a,b,c,d)$ of nonnegative integers satisfying\n$$n=a^4+b^2+\\frac{c^4+d^2}{5}.$$\n\nIs $r(n)>0$ for every nonnegative integer $n$?"
+        },
+        "dependencies": "Natural number arithmetic, powers, ordered tuples and lists.",
+        "domains": "The index and all four coordinates are nonnegative integers. Tuples are ordered and repetitions are allowed.",
+        "evidence": {
+          "audit_sha256": "d553a70a58d0dab703ccddc8c2241638b6d2f95a7ae453a009018e545b1212b7",
+          "owner_pull_request": 1,
+          "proposal_sha256": "d64087e758e5ff2eedb65f306596061f38376aeeaf4ed7f690490a9a72ff06fa"
+        },
+        "nonvacuity": "Four zeros give the only tuple at zero. The input eight has a unique tuple with first coordinate zero and the other three equal to two.",
+        "preparer": "site-publication-d285983f73b2d604a6fe5c339cf543f7f33e49c6",
+        "reviewer": "site-review-nlM73obKNJhMkZXeEMtJPC6KphKT-d7SvbrcjNwUG9w",
+        "source_sha256": "fe49c8a5b2fd7cac3ffce2d43ea52c596872d7378c4c20015e895390e66c97a2",
+        "target_digest": "b1c6be9ef15aad2841bd50db8a29228edceffe2d8e61ea2ed14b9ee7417a44e4"
+      },
+      "source": {
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "Zhi-Wei Sun, OEIS A349945, revision thirty-five, lines five and six, Conjecture one on existence.",
+        "path": "README.md",
+        "prior_credit": "Zhi-Wei Sun gave the table and the first conjecture. JeremyDevs formalized the counting rule. ordinarybob established scaling, and Cameron-Lyons and k-karthik-pai gave bounds in finite ranges. Smaran Reddy Damugatla reports a computational check of existence. For the odd case, accorneroluca separated existence from a second representation, crediting Deldor14. Genovia35 and walterreade divided the existence question into ranges. The two finite intervals have versions by survexman and evstki, and by KoaOkano and walterreade, respectively.",
+        "revision": "d285983f73b2d604a6fe5c339cf543f7f33e49c6",
+        "sha256": "fe49c8a5b2fd7cac3ffce2d43ea52c596872d7378c4c20015e895390e66c97a2"
+      },
+      "state": "ready",
+      "target_digest": "b1c6be9ef15aad2841bd50db8a29228edceffe2d8e61ea2ed14b9ee7417a44e4"
     }
   }
 }
