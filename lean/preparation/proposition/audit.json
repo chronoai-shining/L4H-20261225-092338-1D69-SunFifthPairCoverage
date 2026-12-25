@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "A coordinate may equal zero; in particular the all-zero tuple is in the domain.",
+      "clause": "domain",
+      "conclusion": "Every admissible witness uses precisely the four coordinate domains of the source.",
+      "definitions": "Nat is the nonnegative integers, and the nested product records exactly four entries.",
+      "dependencies": "The encoding only needs natural numbers and ordered finite products.",
+      "hypotheses": "Nonnegativity is intrinsic to the type and does not invoke membership in a separate restricted subset.",
+      "nonvacuity": "The tuple of four zeros is admissible at n equals zero by direct substitution.",
+      "quantifiers": "The tuple has four natural-number coordinates for each fixed natural index n.",
+      "scope_and_credit": "The unweighted formula is from Sun's A349945, revision 35, line 5.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The two equal squares in the representation at eight occupy different positions.",
+      "clause": "order",
+      "conclusion": "Each ordered representation is a single tuple, even when some entries coincide.",
+      "definitions": "The first and third positions have exponent four, and the second and fourth have exponent two.",
+      "dependencies": "Product projections preserve the original positions before natural arithmetic is performed.",
+      "hypotheses": "There is no ordering by magnitude, distinctness condition, or quotient by permutations.",
+      "nonvacuity": "The tuple zero, two, two, two represents eight and uses repeated entries.",
+      "quantifiers": "Each tuple is unpacked in the same order for every index and witness.",
+      "scope_and_credit": "The unweighted formula is from Sun's A349945, revision 35, line 5.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At zero all four nonnegative powered terms must vanish, so every coordinate is zero.",
+      "clause": "identity",
+      "conclusion": "The natural-number equality is equivalent to the source rational equality without truncation.",
+      "definitions": "The equation multiplies the integral index and the first two terms by five.",
+      "dependencies": "Only natural addition, multiplication and powers are needed; rational division is represented by the equivalent equality.",
+      "hypotheses": "Since five is positive, clearing the denominator preserves equality and forces divisibility of the numerator.",
+      "nonvacuity": "At eight the first pair contributes four and the last two contribute twenty divided by five.",
+      "quantifiers": "The relation is tested at the given index for each ordered tuple under consideration.",
+      "scope_and_credit": "The unweighted formula is from Sun's A349945, revision 35, line 5.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Index zero is included and is represented by the tuple of zeros.",
+      "clause": "nonnegative",
+      "conclusion": "Each natural n individually has an admissible representation if the target holds.",
+      "definitions": "Natural indexing agrees with the nonnegative integers used by Sun.",
+      "dependencies": "The quantifier uses Nat and the already checked cleared-form representation relation.",
+      "hypotheses": "There is no parity, congruence, or size cutoff on the index.",
+      "nonvacuity": "Index eight is another explicit case and is represented by zero, two, two, two.",
+      "quantifiers": "The universal quantifier covers every natural n without a finite upper bound.",
+      "scope_and_credit": "This is the unbounded positivity assertion in the first conjunct of Sun's Conjecture 1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At index zero the all-zero tuple gives an explicit witness.",
+      "clause": "exists",
+      "conclusion": "Nonemptiness is equivalent to the positive cardinality stated in the source.",
+      "definitions": "An admissible tuple is one meeting the natural equality after clearing the denominator.",
+      "dependencies": "The correspondence uses finiteness of the representation set and the equivalence of positivity to nonemptiness.",
+      "hypotheses": "The underlying representation set is finite for each n because all contributions are nonnegative.",
+      "nonvacuity": "At index eight the tuple zero, two, two, two witnesses positivity directly.",
+      "quantifiers": "There is an existentially chosen ordered tuple for each universally given n.",
+      "scope_and_credit": "Sun stated positivity in line 6; finite tests do not provide the universal witnesses.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "d64087e758e5ff2eedb65f306596061f38376aeeaf4ed7f690490a9a72ff06fa",
+  "repository": "lean4human/L4H-20261225-092338-1D69-SunFifthPairCoverage",
+  "reviewer_operation": "site-review-nlM73obKNJhMkZXeEMtJPC6KphKT-d7SvbrcjNwUG9w",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Revision 35, lines 5 through 6, asks for a positive representation count at every nonnegative integer. A finite set has positive cardinality precisely when some ordered tuple satisfies the cleared equation, and the target retains the full unbounded index range.",
+  "source_digest": "fe49c8a5b2fd7cac3ffce2d43ea52c596872d7378c4c20015e895390e66c97a2",
+  "target_id": "proposition"
+}

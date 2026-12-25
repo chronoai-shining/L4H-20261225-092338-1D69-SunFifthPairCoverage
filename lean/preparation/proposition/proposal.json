@@ -1,0 +1,99 @@
+{
+  "clauses": [
+    {
+      "excerpt": "a,b,c,d nonnegative integers",
+      "id": "domain",
+      "lean_fragment": "t : Nat × Nat × Nat × Nat",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a,b,c,d",
+      "id": "order",
+      "lean_fragment": "let (a, b, c, d) := t",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a^4 + b^2 + (c^4 + d^2)/5",
+      "id": "identity",
+      "lean_fragment": "5 * n = 5 * (a ^ 4 + b ^ 2) + c ^ 4 + d ^ 2",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "for all n >= 0",
+      "id": "nonnegative",
+      "lean_fragment": "∀ n : Nat",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a(n) > 0",
+      "id": "exists",
+      "lean_fragment": "∃ t : Nat × Nat × Nat × Nat, sunFifthPair n t",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-d285983f73b2d604a6fe5c339cf543f7f33e49c6",
+  "reading": {
+    "en": {
+      "contribution": "This asks for a representation at every input, including arbitrarily large integers.",
+      "credit": "Zhi-Wei Sun gave the table and the first conjecture. JeremyDevs formalized the counting rule. ordinarybob established scaling, and Cameron-Lyons and k-karthik-pai gave bounds in finite ranges. Smaran Reddy Damugatla reports a computational check of existence. For the odd case, accorneroluca separated existence from a second representation, crediting Deldor14. Genovia35 and walterreade divided the existence question into ranges. The two finite intervals have versions by survexman and evstki, and by KoaOkano and walterreade, respectively.",
+      "motivation": "The divisibility condition restricts the possible pairs of last coordinates.",
+      "statement": "For each nonnegative integer $n$, let $r(n)$ count the ordered quadruples $(a,b,c,d)$ of nonnegative integers satisfying\n$$n=a^4+b^2+\\frac{c^4+d^2}{5}.$$\n\nIs $r(n)>0$ for every nonnegative integer $n$?",
+      "title": "Universal sums of two fourth powers and two squares with denominator five"
+    },
+    "zh": {
+      "contribution": "这个问题要求每个非负整数都有表示，包括任意大的整数。",
+      "credit": "孙智伟给出数表并提出第一个猜想。JeremyDevs 写出计数的形式定义，ordinarybob 给出缩放关系，Cameron-Lyons 和 k-karthik-pai 给出有限范围内的下界。Smaran Reddy Damugatla 报告了存在性的计算检验。 在奇数情形，accorneroluca 将存在性与另一个表示的要求分开，并注明 Deldor14 的贡献。Genovia35 和 walterreade 将存在性问题分段。前两个有限区间的结果分别有 survexman 与 evstki、KoaOkano 与 walterreade 的版本。",
+      "motivation": "整除条件限制了最后两个变量的取值组合。",
+      "statement": "对每个非负整数 $n$，令 $r(n)$ 为满足下式的非负整数有序四元组 $(a,b,c,d)$ 的个数。\n$$n=a^4+b^2+\\frac{c^4+d^2}{5}.$$\n\n是否每个非负整数 $n$ 都满足 $r(n)>0$？",
+      "title": "分母为五的两个四次幂与两个平方能否表示所有非负整数"
+    }
+  },
+  "repository": "lean4human/L4H-20261225-092338-1D69-SunFifthPairCoverage",
+  "review_scope": {
+    "boundary_cases": "The domain includes zero and has no upper bound.",
+    "correspondence": {
+      "conclusion": "At least one quadruple gives that integer.",
+      "correspondence": "Multiplication by the specified positive denominator enforces exact division. Each coordinate is bounded at a fixed input by its own nonnegative summand. Existence is equivalent to positivity of the finite count.",
+      "definitions": "The index and all four coordinates are nonnegative integers. Tuples are ordered and repetitions are allowed.",
+      "hypotheses": "Every nonnegative integer.",
+      "reviewer": "site-review-nlM73obKNJhMkZXeEMtJPC6KphKT-d7SvbrcjNwUG9w",
+      "scope": "The domain includes zero and has no upper bound.",
+      "source_statement": "For each nonnegative integer $n$, let $r(n)$ count the ordered quadruples $(a,b,c,d)$ of nonnegative integers satisfying\n$$n=a^4+b^2+\\frac{c^4+d^2}{5}.$$\n\nIs $r(n)>0$ for every nonnegative integer $n$?"
+    },
+    "dependencies": "Natural number arithmetic, powers, ordered tuples and lists.",
+    "domains": "The index and all four coordinates are nonnegative integers. Tuples are ordered and repetitions are allowed.",
+    "nonvacuity": "Four zeros give the only tuple at zero. The input eight has a unique tuple with first coordinate zero and the other three equal to two.",
+    "preparer": "site-publication-d285983f73b2d604a6fe5c339cf543f7f33e49c6",
+    "reviewer": "site-review-nlM73obKNJhMkZXeEMtJPC6KphKT-d7SvbrcjNwUG9w",
+    "source_sha256": "fe49c8a5b2fd7cac3ffce2d43ea52c596872d7378c4c20015e895390e66c97a2",
+    "target_digest": "b1c6be9ef15aad2841bd50db8a29228edceffe2d8e61ea2ed14b9ee7417a44e4"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Zhi-Wei Sun"
+    ],
+    "locator": "Zhi-Wei Sun, OEIS A349945, revision thirty-five, lines five and six, Conjecture one on existence.",
+    "path": "README.md",
+    "prior_credit": "Zhi-Wei Sun gave the table and the first conjecture. JeremyDevs formalized the counting rule. ordinarybob established scaling, and Cameron-Lyons and k-karthik-pai gave bounds in finite ranges. Smaran Reddy Damugatla reports a computational check of existence. For the odd case, accorneroluca separated existence from a second representation, crediting Deldor14. Genovia35 and walterreade divided the existence question into ranges. The two finite intervals have versions by survexman and evstki, and by KoaOkano and walterreade, respectively.",
+    "revision": "d285983f73b2d604a6fe5c339cf543f7f33e49c6",
+    "sha256": "fe49c8a5b2fd7cac3ffce2d43ea52c596872d7378c4c20015e895390e66c97a2"
+  },
+  "source_digest": "fe49c8a5b2fd7cac3ffce2d43ea52c596872d7378c4c20015e895390e66c97a2",
+  "sources": {
+    "README.md": {
+      "sha256": "fe49c8a5b2fd7cac3ffce2d43ea52c596872d7378c4c20015e895390e66c97a2"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Init\n\ndef sunFifthPair (n : Nat) (t : Nat × Nat × Nat × Nat) : Prop :=\n  let (a, b, c, d) := t\n  5 * n = 5 * (a ^ 4 + b ^ 2) + c ^ 4 + d ^ 2\n\ndef wishpool_target_prop : Prop :=\n  ∀ n : Nat, ∃ t : Nat × Nat × Nat × Nat, sunFifthPair n t\n",
+    "state": "preparing",
+    "target_digest": "b1c6be9ef15aad2841bd50db8a29228edceffe2d8e61ea2ed14b9ee7417a44e4"
+  },
+  "target_id": "proposition"
+}
